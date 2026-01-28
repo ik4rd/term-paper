@@ -1,0 +1,79 @@
+\documentclass{article}
+\nocite{*} % bibliography error ignorance
+
+% Окружение
+\usepackage{packages}
+\usepackage{environments}
+\usepackage{commands}
+\usepackage{titlepage}
+
+
+% Тип проекта
+\setToProgram{}
+
+
+% Выбрать одно из трех:
+%       КТ1 -- \setStageOne{}
+%       КТ2 -- \setStageTwo{}
+%       Финальная версия -- \setStageFinal{}
+\setStageOne{}
+%\setStageTwo{}
+%\setStageFinal{}
+
+
+% Подпись студента
+% (сюда можно воткнуть картинку подписи с помощью \includegraphics[scale=0.2]{<имя файла>})
+% (scale подбирается индивидуально для конкретной картинки)
+\setStudentSgn{}
+
+
+% Подпись руководителя
+% (сюда можно воткнуть картинку подписи с помощью \includegraphics[scale=0.2]{<имя файла>})
+% (scale подбирается индивидуально для конкретной картинки)
+\setAdvisorSgn{}
+
+
+% Название проекта + год
+\setTitle{Колоночный движок с нуля}
+\setYear{2026}
+
+
+% Для студента
+\setGroup{246}
+\setStudent{И.Н.Кардашевский}
+\setStudentDate{} % дата подписи студента
+
+
+% Для руководителя
+\setAdvisor{Герман Сергеевич Перов}
+\setAdvisorTitle{Ст. разработчик, Группа разработки систем хранения данных Т-Банка}
+\setAdvisorAffiliation{Базовая кафедра Т-Банка}
+\setAdvisorDate{} % дата подписи руководителя
+\setGrade{}       % оценка за работу
+
+
+\begin{document}
+
+
+% Титульник + содержание
+\makeTitlePage{}
+\tableofcontents{}
+
+
+\section{Аннотация}
+\section{Введение}
+\section{Постановка задачи и требования}
+\section{Обзор литературы и аналогов}
+\section{Архитектура и дизайн проекта}
+\section{Формат хранения данных}
+\section{Реализация}
+\section{Эксперименты}
+\section{Заключение}
+
+
+% Список литературы
+\bibliographystyle{plainurl}
+\bibliography{bibl}
+
+
+\end{document}
